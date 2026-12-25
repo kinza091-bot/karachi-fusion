@@ -14,7 +14,7 @@ export default function Page() {
     <div className="min-h-screen bg-black text-white px-4 py-10">
       <Link href="/" className="text-orange-500 text-sm">← Back to Home</Link>
       <h1 className="text-3xl md:text-5xl font-black mt-4">Contact Us</h1>
-      <p className="text-gray-400 mt-2 text-sm">Order karo ya sawal poocho!</p>
+      <p className="text-gray-400 mt-2 text-sm">Order!</p>
 
       <div className="grid md:grid-cols-2 gap-4 mt-8 max-w-5xl mx-auto">
         <div className="bg-zinc-900 rounded-2xl p-6">
