@@ -23,11 +23,11 @@ export default function Page() {
           <p className="text-gray-400 text-sm mt-1">📞 0336-1348194</p>
           <p className="text-gray-400 text-sm mt-1">🕐 12 PM - 2 AM Everyday Open</p>
           <p className="text-gray-400 text-sm mt-1">✉️ karachifusion@gmail.com</p>
-          <a href="https://wa.me/923361348194" target="_blank" className="inline-block mt-5 bg-green-500 text-black px-5 py-2 rounded-full text-sm font-bold">WhatsApp Pe Order Karo</a>
+          <a href="https://wa.me/923361348194" target="_blank" className="inline-block mt-5 bg-green-500 text-black px-5 py-2 rounded-full text-sm font-bold">Online order</a>
           <div className="bg-zinc-800 rounded-xl p-4 mt-6">
             <p className="font-bold text-sm">Google Map:</p>
             <p className="text-gray-400 text-xs mt-1">Main Hassan Square, Karachi</p>
-            <a href="https://www.google.com/maps/search/?api=1&query=Hassan+Square+Karachi" target="_blank" className="text-orange-500 text-sm font-bold underline">Map Pe Dekho →</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Hassan+Square+Karachi" target="_blank" className="text-orange-500 text-sm font-bold underline">Map Direction →</a>
           </div>
         </div>
 
@@ -37,7 +37,7 @@ export default function Page() {
           <input value={num} onChange={(e) => setNum(e.target.value)} placeholder="Enter Number" className="w-full mt-3 bg-zinc-800 rounded-xl px-4 py-3 text-sm outline-none" />
           <textarea value={msg} onChange={(e) => setMsg(e.target.value)} placeholder="What would you order?" className="w-full mt-3 bg-zinc-800 rounded-xl px-4 py-3 text-sm outline-none h-24" />
           <a href={waLink} target="_blank" className="block text-center w-full mt-4 bg-orange-500 text-black py-3 rounded-full font-bold text-sm">Send Message</a>
-          <p className="text-gray-400 text-xs text-center mt-2">Dabate hi WhatsApp khulega, wahan Send dabana hai!</p>
+          <p className="text-gray-400 text-xs text-center mt-2">Order on Whatsapp!</p>
         </div>
       </div>
     </div>
