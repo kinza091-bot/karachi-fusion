@@ -7,7 +7,7 @@ export default function Page() {
   const [num, setNum] = useState("");
   const [msg, setMsg] = useState("");
 
-  const text = `Assalam-o-Alaikum! Mera naam ${name} hai. Mera number ${num} hai. Mujhe order karna hai: ${msg}`;
+  const text = `Assalam-o-Alaikum! My Name is ${name}. This is my number ${num}. I ordered: ${msg}`;
   const waLink = `https://wa.me/923361348194?text=${encodeURIComponent(text)}`;
 
   return (
