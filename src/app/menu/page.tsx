@@ -1,29 +1,28 @@
 import Link from "next/link";
 
 const categories = [
-  { name: "Starters", link: "/menu/starters", price: "Rs 250 se" },
-  { name: "Chicken Burgers", link: "/menu/chicken-burgers", price: "Rs 350 se" },
-  { name: "Bawaal Burgers", link: "/menu/bawaal-burgers", price: "Rs 450 se" },
-  { name: "Rolls", link: "/menu/rolls", price: "Rs 300 se" },
-  { name: "Fries", link: "/menu/fries", price: "Rs 250 se" },
-  { name: "Beef Burgers", link: "/menu/beef-burgers", price: "Rs 500 se" },
-  { name: "Sandwiches", link: "/menu/sandwiches", price: "Rs 350 se" },
-  { name: "Wraps", link: "/menu/wraps", price: "Rs 400 se" },
-  { name: "Beverages", link: "/menu/beverages", price: "Rs 150 se" },
+  { name: "Starters", desc: "Crispy & Tasty Bites", link: "/menu/starters" },
+  { name: "Chicken Burgers", desc: "Juicy & Crispy", link: "/menu/chicken-burgers" },
+  { name: "Bawaal Burgers", desc: "Our Speciality!", link: "/menu/bawaal-burgers" },
+  { name: "Rolls", desc: "Hot & Spicy Rolls", link: "/menu/rolls" },
+  { name: "Fries", desc: "Crispy Golden Fries", link: "/menu/fries" },
+  { name: "Beef Burgers", desc: "Premium Beef", link: "/menu/beef-burgers" },
+  { name: "Sandwiches", desc: "Fresh & Loaded", link: "/menu/sandwiches" },
+  { name: "Wraps", desc: "Soft & Saucy", link: "/menu/wraps" },
+  { name: "Beverages", desc: "Ice Cold Drinks", link: "/menu/beverages" },
 ];
 
-export default function MenuPage() {
+export default function Menu() {
   return (
-    <div className="min-h-screen bg-black text-white px-4 md:px-10 py-10">
-      <h1 className="text-3xl md:text-5xl font-black text-center">Our Menu</h1>
-      <p className="text-center text-gray-400 mt-2 text-sm md:text-base">Category select karo, uska alag page khulega!</p>
-
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-10">
-        {categories.map((cat) => (
-          <Link key={cat.name} href={cat.link} className="bg-zinc-900 p-6 rounded-2xl">
-            <h2 className="text-xl font-bold">{cat.name}</h2>
-            <p className="text-orange-500 mt-2">{cat.price}</p>
-            <p className="text-sm text-gray-400 mt-1">View Items →</p>
+    <div style={{ padding: "40px 20px", maxWidth: "1000px", margin: "0 auto" }}>
+      <h1 style={{ textAlign: "center", fontSize: "38px" }}>Our Menu</h1>
+      <p style={{ textAlign: "center", color: "#aaa" }}>Click on a category, the menu will open!</p>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(250px, 1fr))", gap: "20px", marginTop: "30px" }}>
+        {categories.map((c) => (
+          <Link key={c.name} href={c.link} style={{ textDecoration: "none", background: "#222", padding: "25px", borderRadius: "15px", color: "white" }}>
+            <h2 style={{ margin: "0 0 5px 0", color: "#ff9900" }}>{c.name}</h2>
+            <p style={{ margin: "0 0 10px 0", color: "#ccc" }}>{c.desc}</p>
+            <p style={{ margin: 0, color: "#888", fontSize: "14px" }}>View Items →</p>
           </Link>
         ))}
       </div>

@@ -4,7 +4,7 @@ const items = [
   { name: "Chicken Paratha Roll", price: "Rs 300", desc: "Desi paratha, chicken, chutney", img: "https://www.sugarspicenmore.com/wp-content/uploads/2023/05/Chicken-Paratha-Roll-5.jpg" },
   { name: "Malai Boti Roll", price: "Rs 380", desc: "Creamy malai boti, soft paratha", img: "https://thespicemess.com/wp-content/uploads/2021/07/Malai-Boti-Rolls-06-750x1024.jpg" },
   { name: "Zinger Roll", price: "Rs 420", desc: "Zinger strips, mayo, roll", img: "https://www.cravenbake.com/images/fastfood/Zinger-Roll-Pratha.jpg" },
-  { name: "Beef Seekh Roll", price: "Rs 450", desc: "Seekh kabab, onion, raita", img: "https://img.menuwing.org/restaurants/cmr20tdrtd62f93e80ba05f78/products/product-c7b64d1f-fcb2-4a32-8fda-478761ed40cb.jpg" },
+  { name: "Beef Seekh Roll", price: "Rs 450", desc: "Seekh kabab, onion, raita", img: "/beef-roll.jpg" },
 ];
 
 export default function Page() {
